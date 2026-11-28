@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আলোকিত কোচিং সেন্টার</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+    --color-brand: #0f766e;
+    --font-bn: "Hind Siliguri", sans-serif;
+  }
+</style>
+</head>
+
+<body class="font-bn text-base text-gray-800">
+    <main class="max-w-3xl mx-auto pb-28">
+
+        <!-- Hero Section: gradient background, rounded bottom, eager hero image, white Call button -->
+        <section class="bg-gradient-to-br from-brand to-teal-900 text-white rounded-b-3xl px-5 pt-6 pb-8 space-y-5 shadow-md">
+            <h1 class="text-3xl font-bold leading-tight">আলোকিত কোচিং সেন্টার</h1>
+            <p class="text-lg text-white">নোয়াখালীর শিক্ষার্থীদের মানসম্মত শিক্ষা ও বোর্ড পরীক্ষার সেরা প্রস্তুতির নির্ভরযোগ্য প্রতিষ্ঠান।</p>
+            <!-- Hero image uses loading="eager" with explicit dimensions to avoid layout shift; any non-hero images should use loading="lazy" -->
+            <img src="./assets/images/Classroom-Procedures-min.webp" alt="আলোকিত কোচিং সেন্টারের শ্রেণিকক্ষ" width="800" height="450" loading="eager" class="w-full h-52 object-cover rounded-2xl">
+            <a href="tel:+8801700000000" class="inline-flex items-center justify-center w-full min-h-12 px-6 py-3 rounded-xl bg-white text-brand text-lg font-semibold shadow-sm hover:bg-gray-50 active:scale-95 transition">কল করুন</a>
+        </section>
+
+        <div class="px-4 pt-12 space-y-14">
+
+            <!-- Courses Section: rounded-2xl shadow-md cards with top emoji and subtle active/hover effect -->
+            <section data-reveal class="space-y-4 opacity-0 translate-y-4 transition duration-700 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none">
+                <h2 class="text-2xl font-bold text-gray-900">আমাদের কোর্সসমূহ</h2>
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="bg-white border border-gray-200 rounded-2xl p-5 space-y-2 shadow-md hover:shadow-lg active:scale-95 transition">
+                        <div class="text-2xl" aria-hidden="true">📘</div>
+                        <h3 class="text-xl font-semibold text-brand">ষষ্ঠ - অষ্টম শ্রেণি</h3>
+                        <p class="text-base text-gray-800">বিষয়: গণিত ও ইংরেজি</p>
+                        <p class="text-base text-gray-600">সময়: বিকাল ৩:০০ - ৪:৩০</p>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-2xl p-5 space-y-2 shadow-md hover:shadow-lg active:scale-95 transition">
+                        <div class="text-2xl" aria-hidden="true">🔬</div>
+                        <h3 class="text-xl font-semibold text-brand">নবম - দশম শ্রেণি (এসএসসি)</h3>
+                        <p class="text-base text-gray-800">বিষয়: ইংরেজি, সাধারণ গণিত, পদার্থবিজ্ঞান, রসায়ন ও উচ্চতর গণিত</p>
+                        <p class="text-base text-gray-600">সময়: সকাল ৮:০০ - ৯:৩০ ও বিকাল ৪:৩০ - ৬:০০</p>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-2xl p-5 space-y-2 shadow-md hover:shadow-lg active:scale-95 transition">
+                        <div class="text-2xl" aria-hidden="true">💻</div>
+                        <h3 class="text-xl font-semibold text-brand">একাদশ - দ্বাদশ শ্রেণি (এইচএসসি)</h3>
+                        <p class="text-base text-gray-800">বিষয়: আইসিটি, পদার্থবিজ্ঞান ও রসায়ন</p>
+                        <p class="text-base text-gray-600">সময়: সন্ধ্যা ৬:০০ - ৭:৩০</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Us Section: scroll reveal added -->
+            <section data-reveal class="space-y-4 opacity-0 translate-y-4 transition duration-700 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none">
+                <h2 class="text-2xl font-bold text-gray-900">কেন আমাদের বেছে নেবেন</h2>
+                <ul class="space-y-3">
+                    <li class="bg-gray-50 border border-gray-200 rounded-2xl p-4 text-base text-gray-800 shadow-sm">
+                        <span class="font-semibold text-brand">১. অভিজ্ঞ শিক্ষকমণ্ডলী:</span> প্রতিটি বিষয়ের জন্য দক্ষ ও বিষয়ভিত্তিক শিক্ষক দ্বারা সহজবোধ্য পাঠদান।
+                    </li>
+                    <li class="bg-gray-50 border border-gray-200 rounded-2xl p-4 text-base text-gray-800 shadow-sm">
+                        <span class="font-semibold text-brand">২. নিয়মিত মূল্যায়ন:</span> সাপ্তাহিক ও মাসিক পরীক্ষার মাধ্যমে শিক্ষার্থীদের অগ্রগতি যাচাই।
+                    </li>
+                    <li class="bg-gray-50 border border-gray-200 rounded-2xl p-4 text-base text-gray-800 shadow-sm">
+                        <span class="font-semibold text-brand">৩. সীমিত আসনের ব্যাচ:</span> প্রতিটি শিক্ষার্থীকে আলাদা যত্ন ও মনোযোগ দেওয়ার সুব্যবস্থা।
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Teachers Section: no photos, round brand-color initial avatar at top, rounded-2xl shadow-md cards -->
+            <section data-reveal class="space-y-4 opacity-0 translate-y-4 transition duration-700 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none">
+                <h2 class="text-2xl font-bold text-gray-900">আমাদের শিক্ষকমণ্ডলী</h2>
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="bg-white border border-gray-200 rounded-2xl p-5 space-y-2 shadow-md hover:shadow-lg active:scale-95 transition">
+                        <div class="w-12 h-12 rounded-full bg-brand text-white flex items-center justify-center text-xl font-bold" aria-hidden="true">র</div>
+                        <h3 class="text-xl font-semibold text-brand">রাশেদুল ইসলাম</h3>
+                        <p class="text-base font-medium text-gray-800">বিষয়: গণিত ও পদার্থবিজ্ঞান</p>
+                        <p class="text-base text-gray-600">১০ বছরের পাঠদানের অভিজ্ঞতা ও বোর্ড পরীক্ষার বিশেষ প্রস্তুতিমূলক গাইডলাইন।</p>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-2xl p-5 space-y-2 shadow-md hover:shadow-lg active:scale-95 transition">
+                        <div class="w-12 h-12 rounded-full bg-brand text-white flex items-center justify-center text-xl font-bold" aria-hidden="true">ফ</div>
+                        <h3 class="text-xl font-semibold text-brand">ফাতেমা আক্তার</h3>
+                        <p class="text-base font-medium text-gray-800">বিষয়: ইংরেজি</p>
+                        <p class="text-base text-gray-600">সহজ কৌশলে ইংরেজি গ্রামার ও লেখার দক্ষতা বৃদ্ধিতে পারদর্শী।</p>
+                    </div>
+                    <div class="bg-white border border-gray-200 rounded-2xl p-5 space-y-2 shadow-md hover:shadow-lg active:scale-95 transition">
+                        <div class="w-12 h-12 rounded-full bg-brand text-white flex items-center justify-center text-xl font-bold" aria-hidden="true">ত</div>
+                        <h3 class="text-xl font-semibold text-brand">তানভীর আহমেদ</h3>
+                        <p class="text-base font-medium text-gray-800">বিষয়: রসায়ন ও আইসিটি</p>
+                        <p class="text-base text-gray-600">বাস্তব উদাহরণের মাধ্যমে জটিল বিষয়গুলো সহজভাবে বুঝিয়ে থাকেন।</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section: 2-column grid with big bold brand-colored numbers and 16px labels -->
+            <section data-reveal class="space-y-4 opacity-0 translate-y-4 transition duration-700 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none">
+                <h2 class="text-2xl font-bold text-gray-900">আমাদের সাফল্য</h2>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gray-50 border border-gray-200 rounded-2xl p-5 text-center space-y-1 shadow-md">
+                        <p class="text-3xl font-bold text-brand">৫০+</p>
+                        <p class="text-base text-gray-600">এসএসসি-তে জিপিএ ৫</p>
+                    </div>
+                    <div class="bg-gray-50 border border-gray-200 rounded-2xl p-5 text-center space-y-1 shadow-md">
+                        <p class="text-3xl font-bold text-brand">১০০+</p>
+                        <p class="text-base text-gray-600">নিয়মিত শিক্ষার্থী</p>
+                    </div>
+                    <div class="col-span-2 bg-gray-50 border border-gray-200 rounded-2xl p-5 text-center space-y-1 shadow-md">
+                        <p class="text-3xl font-bold text-brand">৫ বছর</p>
+                        <p class="text-base text-gray-600">পাঠদানের অভিজ্ঞতা</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Admission Info Section: scroll reveal added -->
+            <section data-reveal class="space-y-4 opacity-0 translate-y-4 transition duration-700 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none">
+                <h2 class="text-2xl font-bold text-gray-900">ভর্তি তথ্য</h2>
+                <div class="bg-white border border-gray-200 rounded-2xl p-5 space-y-5 shadow-md">
+                    <div class="space-y-2">
+                        <h3 class="text-xl font-semibold text-brand">ভর্তির ধাপসমূহ</h3>
+                        <ol class="list-decimal list-inside space-y-2 text-base text-gray-800">
+                            <li>ফোনে বা সরাসরি অফিসে এসে পছন্দের ব্যাচ ও সময় নিশ্চিত করুন।</li>
+                            <li>কোচিং অফিস থেকে ভর্তি ফরম সংগ্রহ করে পূরণ করুন।</li>
+                            <li>নির্ধারিত ভর্তি ফি জমা দিয়ে ক্লাস রুটিন সংগ্রহ করুন।</li>
+                        </ol>
+                    </div>
+                    <div class="border-t border-gray-200 pt-4 space-y-2">
+                        <h3 class="text-xl font-semibold text-brand">প্রয়োজনীয় কাগজপত্র</h3>
+                        <ul class="list-disc list-inside space-y-2 text-base text-gray-800">
+                            <li>শিক্ষার্থীর ২ কপি পাসপোর্ট সাইজের ছবি।</li>
+                            <li>পূর্ববর্তী শ্রেণির পরীক্ষার নম্বরপত্র বা পরিচয়পত্রের ফটোকপি।</li>
+                            <li>অভিভাবকের সচল মোবাইল নম্বর।</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section: scroll reveal and active button feedback -->
+            <section data-reveal class="space-y-4 opacity-0 translate-y-4 transition duration-700 motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none">
+                <h2 class="text-2xl font-bold text-gray-900">যোগাযোগ</h2>
+                <div class="bg-white border border-gray-200 rounded-2xl p-5 space-y-4 shadow-md">
+                    <div class="space-y-1">
+                        <p class="text-base font-semibold text-gray-900">ঠিকানা:</p>
+                        <p class="text-base text-gray-700">বাড়ি নং ১২, কলেজ রোড, মাইজদী কোর্ট, নোয়াখালী।</p>
+                    </div>
+                    <div class="space-y-1">
+                        <p class="text-base font-semibold text-gray-900">ফোন:</p>
+                        <a href="tel:+8801700000000" class="inline-flex items-center min-h-12 text-lg font-semibold text-brand underline">০১৭০০-০০০০০০</a>
+                    </div>
+                    <a href="https://wa.me/8801700000000" class="inline-flex items-center justify-center w-full min-h-12 px-6 py-3 rounded-xl bg-brand text-white text-lg font-semibold active:scale-95 transition">হোয়াটসঅ্যাপে মেসেজ করুন</a>
+                    <div class="bg-gray-100 border border-gray-200 rounded-xl p-6 text-center text-base text-gray-600">
+                        ম্যাপ প্লেসহোল্ডার — মাইজদী কোর্ট, নোয়াখালী
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer Section -->
+            <footer class="pt-4 text-center text-base text-gray-500">
+                নমুনা ডিজাইন
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Floating Bottom Action Bar: Call + WhatsApp fixed buttons -->
+    <div class="fixed bottom-0 inset-x-0 bg-white border-t border-gray-200 p-3">
+        <div class="max-w-3xl mx-auto grid grid-cols-2 gap-3">
+            <a href="tel:+8801700000000" class="inline-flex items-center justify-center min-h-12 px-4 py-3 rounded-xl bg-brand text-white text-base font-semibold active:scale-95 transition">কল করুন</a>
+            <a href="https://wa.me/8801700000000" class="inline-flex items-center justify-center min-h-12 px-4 py-3 rounded-xl bg-gray-100 border border-gray-300 text-brand text-base font-semibold active:scale-95 transition">হোয়াটসঅ্যাপ</a>
+        </div>
+    </div>
+
+    <!-- Scroll animation script loaded with defer -->
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
